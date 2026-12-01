@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"facturaapp","l":"FacturaApp"},{"p":"facturaapp","l":"FacturaApp_Launcher"},{"p":"facturaapp","l":"FacturaController"}];updateSearchResults();
