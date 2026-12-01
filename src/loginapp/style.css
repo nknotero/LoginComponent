@@ -1,0 +1,53 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+.root-container {
+    -fx-background-color: linear-gradient(to bottom right, #2b5876, #4e4376);
+}
+
+.title-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.field-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #f0f0f0;
+}
+
+.text-field {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-text-fill: #333333;
+    -fx-prompt-text-fill: #777777;
+    -fx-padding: 8px;
+    -fx-background-radius: 5px;
+}
+
+.primary-button {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 10px;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #45a049;
+}
+
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-underline: true;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-text-fill: #dcdcdc;
+}
+

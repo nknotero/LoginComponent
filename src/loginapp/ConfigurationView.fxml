@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<VBox alignment="CENTER" spacing="10.0" styleClass="root-container" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="loginapp.ConfigurationController">
+    <padding>
+        <Insets bottom="20.0" left="30.0" right="30.0" top="20.0" />
+    </padding>
+    <Label styleClass="title-label" text="Configuración de base de datos" />
+    <VBox spacing="3">
+        <Label styleClass="field-label" text="Servidor / host:"/>
+        <TextField fx:id="txtHost" promptText="localhost" styleClass="text-field"/>
+    </VBox>
+    
+    <VBox spacing="3">
+        <Label styleClass="field-label" text="Puerto:"/>
+        <TextField fx:id="txtPuerto" promptText="3306" styleClass="text-field"/>
+    </VBox>
+    
+    <VBox spacing="3">
+        <Label styleClass="field-label" text="Nombre de la base de datos:"/>
+        <TextField fx:id="txtBaseDatos" promptText="login_db" styleClass="text-field"/>
+    </VBox>
+    
+    <VBox spacing="3">
+        <Label styleClass="field-label" text="Usuario de MySQL:"/>
+        <TextField fx:id="txtUsuarioBD" promptText="root" styleClass="text-field"/>
+    </VBox>
+    
+    
+    <VBox spacing="3">
+        <Label styleClass="field-label" text="Contraseña de MySQL:"/>
+        <PasswordField fx:id="txtPasswordBD" promptText="Contraseña (puede estar vacía)" styleClass="text-field"/>
+    </VBox>
+    
+    <VBox spacing="3">
+        <Label styleClass="field-label" text="Tabla de usuarios:"/>
+        <TextField fx:id="txtTabla" promptText="usuarios" styleClass="text-field"/>
+    </VBox>
+    
+    <VBox spacing="3">
+        <Label styleClass="field-label" text="Columna del nombre de usuario:"/>
+        <TextField fx:id="txtColumnaUsuario" promptText="username" styleClass="text-field"/>
+    </VBox>
+    
+    <VBox spacing="3">
+        <Label styleClass="field-label" text="Columna de la contraseña:"/>
+        <TextField fx:id="txtColumnaPassword" promptText="password" styleClass="text-field"/>
+    </VBox>
+    
+    <Button maxWidth="1.7976931348623157E308" onAction="#handleGuardar" styleClass="primary-button" text="Guardar configuración" />
+    <Button maxWidth="1.7976931348623157E308" onAction="#handleVolver" styleClass="secondary-button" text="Volver al inicio" />
+</VBox>
